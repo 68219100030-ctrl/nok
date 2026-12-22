@@ -47,7 +47,6 @@ total = prices
 
 st.write("ราคาของแต่ละชิ้น: ",prices,"บาท")
 st.write("จำนวน: ",quantity,"ชิ้น")
-st.subheader(f"ยอดรวม{total:,}บาท")
 st.divider()
 #การยืนยันคำสั่งซื้อ
 if st.button("ยืนยันการสั่งซื้อ"):
