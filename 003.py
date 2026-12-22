@@ -61,7 +61,6 @@ if st.button("ยืนยันการสั่งซื้อ"):
     st.write("ประเภทบริการ:",product)
     st.write("จำนวน:",quantity,"ชิ้น")
     st.write("ราคาของแต่ละชิ้น:",prices,"บาท")
-
+    
     st.success(f"ยอดชำระ{total:,}บาท")
 st.caption("Croissant House")
-
