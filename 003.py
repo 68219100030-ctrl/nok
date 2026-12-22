@@ -5,7 +5,7 @@ st.set_page_config(
      page_icon="🥐"
  )
  
- prices = {
+prices = {
     "คุกกี้":10,
     "ครัวซอง":18,
     "เค้ก":80
