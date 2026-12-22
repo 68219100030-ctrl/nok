@@ -14,9 +14,9 @@ prices = {
 st.title("🥐 CROISSANT HOUSE")
 st.write("ระบบจำหน่ายเบเกอรี่ออนไลน์")
 
- st.divider()
+st.divider()
  
- st.subheader("รายการเบเกอรี่")
+st.subheader("รายการเบเกอรี่")
  col1, col2, col3 = st.columns(3)
  with col1:
      st.info("🥐 ครัวซองต์")
