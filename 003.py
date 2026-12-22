@@ -43,9 +43,9 @@ quantity = st.number_input(
      value=1
  )
  
-price = prices[ticket]
+price = prices[product]
 total = price * quantity
- 
+
 st.write("ราคาต่อตัว: ",price,"บาท")
 st.write("จำนวน: ",quantity,"ตัว")
 st.subheader(f"ยอดรวม{total:,}บาท")
