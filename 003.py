@@ -17,7 +17,7 @@ st.write("ระบบจำหน่ายเบเกอรี่ออนไ�
 st.divider()
  
 st.subheader("รายการเบเกอรี่")
- col1, col2, col3 = st.columns(3)
+col1, col2, col3 = st.columns(3)
  with col1:
      st.info("🥐 ครัวซองต์")
      st.write("35 บาท/ชิ้น")
