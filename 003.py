@@ -43,7 +43,8 @@ quantity = st.number_input(
      value=1
  )
 
-total = prices
+price = prices
+total = price * quantity 
 
 st.write("ราคาของแต่ละชิ้น: ",prices,"บาท")
 st.write("จำนวน: ",quantity,"ชิ้น")
