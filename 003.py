@@ -18,17 +18,15 @@ st.divider()
  
 st.subheader("รายการเบเกอรี่")
 col1, col2, col3 = st.columns(3)
- with col1:
-     st.info("🥐 ครัวซองต์")
-     st.write("35 บาท/ชิ้น")
- 
- with col2:
-     st.info("🍰 เค้ก")
-     st.write("80 บาท/ชิ้น")
- 
- with col3:
-     st.info("🍪 คุกกี้")
-     st.write("15 บาท/ชิ้น")
+with col1:
+   st.info("🥐 ครัวซองต์")
+   st.write("35 บาท/ชิ้น")
+with col2:
+   st.info("🍰 เค้ก")
+   st.write("80 บาท/ชิ้น")
+with col3:
+   st.info("🍪 คุกกี้")
+   st.write("15 บาท/ชิ้น")
  
  st.divider()
  
