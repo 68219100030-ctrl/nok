@@ -45,7 +45,7 @@ quantity = st.number_input(
 
 total = prices
 
-st.write("ราคาของแต่ละชิ้น: ",price,"บาท")
+st.write("ราคาของแต่ละชิ้น: ",prices,"บาท")
 st.write("จำนวน: ",quantity,"ชิ้น")
 st.subheader(f"ยอดรวม{total:,}บาท")
 st.divider()
