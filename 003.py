@@ -31,8 +31,8 @@ with col3:
 st.divider()
  
 st.subheader("แบบฟอร์มสั่งซื้อ")
- name = st.text_input("ชื่อผู้ซื้อ")
- product = st.selectbox(
+name = st.text_input("ชื่อผู้ซื้อ")
+product = st.selectbox(
      "เลือกสินค้า",
      ["ครัวซองต์", "เค้ก", "คุกกี้"]
  )
