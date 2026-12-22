@@ -51,11 +51,11 @@ st.write("จำนวน: ",quantity,"ตัว")
 st.subheader(f"ยอดรวม{total:,}บาท")
 st.divider()
 
-if st.button("ยืนยันการสั่งซื้อ"):
-if name.strip() == "":
-   st.error("กรุณากรอกชื่อผู้ซื้อ")
+ if st.button("ยืนยันการสั่งซื้อ"):
+ if name.strip() == "":
+    st.error("กรุณากรอกชื่อผู้ซื้อ")
  else:
-   st.success("สั่งซื้อเบเกอรี่เรียบร้อยแล้ว!")
+    st.success("สั่งซื้อเบเกอรี่เรียบร้อยแล้ว!")
  
  st.subheader("สรุปคำสั่งซื้อ")
  
