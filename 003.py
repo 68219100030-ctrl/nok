@@ -36,7 +36,7 @@ product = st.selectbox(
      "เลือกสินค้า",
      ["ครัวซองต์", "เค้ก", "คุกกี้"]
  )
- quantity = st.number_input(
+quantity = st.number_input(
      "จำนวนสินค้า",
      min_value=1,
      max_value=6,
