@@ -12,7 +12,7 @@ prices = {
 }
  
 st.title("🥐 CROISSANT HOUSE")
- st.write("ระบบจำหน่ายเบเกอรี่ออนไลน์")
+st.write("ระบบจำหน่ายเบเกอรี่ออนไลน์")
 
  st.divider()
  
