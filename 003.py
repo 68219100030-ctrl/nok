@@ -57,7 +57,7 @@ if st.button("ยืนยันการสั่งซื้อ"):
   else:
     st.success("สั่งซื้อเบเกอรี่เรียบร้อยแล้ว!")
  
- st.subheader("สรุปคำสั่งซื้อ")
+    st.subheader("สรุปคำสั่งซื้อ")
  
      st.write("ชื่อผู้ซื้อ:",name)
      st.write("ประเภทเบเกอรี่:",product)
