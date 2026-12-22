@@ -25,7 +25,7 @@ with col2:
    st.info("🥐 ครัวซองต์")
    st.write("18 บาท/ชิ้น")
 with col3:
-   st.info)("🍰 เค้ก")
+   st.info("🍰 เค้ก")
    st.write("80 บาท/ชิ้น")
  
 st.divider()
