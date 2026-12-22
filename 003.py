@@ -28,7 +28,7 @@ with col3:
    st.info("🍪 คุกกี้")
    st.write("15 บาท/ชิ้น")
  
- st.divider()
+st.divider()
  
 st.subheader("แบบฟอร์มสั่งซื้อ")
  name = st.text_input("ชื่อผู้ซื้อ")
@@ -46,10 +46,10 @@ st.subheader("แบบฟอร์มสั่งซื้อ")
  price = prices[product]
  total = price * quantity
  
- st.write("ราคาต่อตัว: ",price,"บาท")
- st.write("จำนวน: ",quantity,"ตัว")
- st.subheader(f"ยอดรวม{total:,}บาท")
- st.divider()
+st.write("ราคาต่อตัว: ",price,"บาท")
+st.write("จำนวน: ",quantity,"ตัว")
+st.subheader(f"ยอดรวม{total:,}บาท")
+st.divider()
 
  if st.button("ยืนยันการสั่งซื้อ"):
  if name.strip() == "":
@@ -57,7 +57,7 @@ st.subheader("แบบฟอร์มสั่งซื้อ")
    else:
      st.success("สั่งซื้อเบเกอรี่เรียบร้อยแล้ว!")
  
-  st.subheader("สรุปคำสั่งซื้อ")
+ st.subheader("สรุปคำสั่งซื้อ")
  
      st.write("ชื่อผู้ซื้อ:",name)
      st.write("ประเภทเบเกอรี่:",product)
