@@ -59,12 +59,12 @@ if st.button("ยืนยันการสั่งซื้อ"):
  
     st.subheader("สรุปคำสั่งซื้อ")
  
-     st.write("ชื่อผู้ซื้อ:",name)
-     st.write("ประเภทเบเกอรี่:",product)
-     st.write("จำนวน:",quantity,"ชิ้น")
-     st.write("ราคาต่อชิ้น:",price,"บาท")
+    st.write("ชื่อผู้ซื้อ:",name)
+    st.write("ประเภทเบเกอรี่:",product)
+    st.write("จำนวน:",quantity,"ชิ้น")
+    st.write("ราคาต่อชิ้น:",price,"บาท")
  
-     st.success(f"ยอดชำระ{total:,}บาท")
+    st.success(f"ยอดชำระ{total:,}บาท")
  st.caption("Croissant House")
 
 from google.colab import files
