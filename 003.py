@@ -43,7 +43,6 @@ quantity = st.number_input(
      value=1
  )
  
-price = prices[ticket]
 total = price * quantity
  
 st.write("ราคาต่อตัว: ",price,"บาท")
