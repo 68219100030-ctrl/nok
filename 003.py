@@ -43,7 +43,7 @@ quantity = st.number_input(
      value=1
  )
 
-price = prices
+price = prices[product]
 total = price * quantity
 
 st.write("ราคาของแต่ละชิ้น: ",price,"บาท")
@@ -60,7 +60,7 @@ if st.button("ยืนยันการสั่งซื้อ"):
     st.subheader("สรุปคำสั่งซื้อ")
 
     st.write("ชื่อผู้ซื้อ:",name)
-    st.write("ประเภทบริการ:",)
+    st.write("ประเภทบริการ:",product)
     st.write("จำนวน:",quantity,"ชิ้น")
     st.write("ราคาของแต่ละบริการ:",price,"บาท")
 
