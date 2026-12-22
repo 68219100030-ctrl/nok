@@ -42,7 +42,8 @@ quantity = st.number_input(
      max_value=6,
      value=1
  )
- 
+
+#คำนวณราคาตั๋ว
 price = prices[ticket]
 total = price * quantity
 
