@@ -42,28 +42,27 @@ quantity = st.number_input(
      max_value=6,
      value=1
  )
-
-#คำนวณราคาตั๋ว
-price = prices
+price = prices[ticket]
 total = price * quantity
 
-st.write("ราคาของแต่ละชิ้น: ",price,"บาท")
-st.write("จำนวน: ",quantity,"ชิ้น")
+st.write("ราคาของแต่ละบริการ: ",price,"บาท")
+st.write("จำนวน: ",quantity,"บริการ")
 st.subheader(f"ยอดรวม{total:,}บาท")
 st.divider()
-
+#การยืนยันคำสั่งซื้อ
 if st.button("ยืนยันการสั่งซื้อ"):
   if name == " ":
     st.error("กรุณากรอกชื่อผู้ซื้อ")
   else:
-    st.success("สั่งซื้อเบเกอรี่เรียบร้อยแล้ว!")
- 
+    st.success("จองบริการเรียบร้อยแล้ว🐶ྀི!")
+
     st.subheader("สรุปคำสั่งซื้อ")
- 
+
     st.write("ชื่อผู้ซื้อ:",name)
-    st.write("ประเภทเบเกอรี่:",product)
-    st.write("จำนวน:",quantity,"ชิ้น")
-    st.write("ราคาต่อชิ้น:",price,"บาท")
- 
+    st.write("ประเภทบริการ:",ticket)
+    st.write("จำนวน:",quantity,"บริการ")
+    st.write("ราคาของแต่ละบริการ:",price,"บาท")
+
     st.success(f"ยอดชำระ{total:,}บาท")
-st.caption("Croissant House")
+st.caption("♡🐾JANRY PET TOWN")
+
