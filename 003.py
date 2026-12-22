@@ -5,11 +5,11 @@ st.set_page_config(
      page_icon="🥐"
  )
  
- prices = {
+ prices = (
      "ครัวซองต์":35,
      "เค้ก":80,
      "คุกกี้": 15
- }
+ )
  
  st.title("🥐 CROISSANT HOUSE")
  st.write("ระบบจำหน่ายเบเกอรี่ออนไลน์")
